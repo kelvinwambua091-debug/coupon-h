@@ -1,0 +1,1023 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coupon Brand | Community</title>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5979536587895968"
+     crossorigin="anonymous"></script>
+    <style>
+        :root {
+            --bg: #f7efe2;
+            --surface: #fffdf8;
+            --surface-soft: rgba(255, 250, 244, 0.82);
+            --text: #1d140f;
+            --muted: #6b5848;
+            --accent: #d88a1e;
+            --accent-dark: #8b4f13;
+            --olive: #244131;
+            --line: rgba(29, 20, 15, 0.1);
+            --shadow: 0 24px 60px rgba(76, 45, 18, 0.14);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            min-height: 100vh;
+            font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", sans-serif;
+            color: var(--text);
+            background:
+                radial-gradient(circle at 14% 10%, rgba(255, 199, 117, 0.34), transparent 30%),
+                radial-gradient(circle at 88% 20%, rgba(36, 65, 49, 0.14), transparent 28%),
+                linear-gradient(180deg, #fff8ed 0%, #f7efe2 56%, #f2e7d9 100%);
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        img,
+        video {
+            display: block;
+            max-width: 100%;
+        }
+
+        button,
+        input,
+        textarea {
+            font: inherit;
+        }
+
+        .page-shell {
+            width: min(1160px, calc(100% - 32px));
+            margin: 20px auto 40px;
+        }
+
+        .topbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 18px;
+            padding: 18px 22px;
+            border-radius: 26px;
+            border: 1px solid rgba(255, 255, 255, 0.72);
+            background: var(--surface-soft);
+            backdrop-filter: blur(14px);
+            box-shadow: 0 18px 40px rgba(85, 52, 21, 0.08);
+        }
+
+        .brand {
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 1.3rem;
+            font-weight: 700;
+            letter-spacing: 0.18em;
+        }
+
+        .brand span {
+            color: var(--accent);
+        }
+
+        .nav-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: flex-end;
+            gap: 10px;
+        }
+
+        .nav-links a {
+            padding: 10px 16px;
+            border-radius: 999px;
+            color: var(--accent-dark);
+            background: rgba(216, 138, 30, 0.08);
+            font-size: 0.95rem;
+            font-weight: 700;
+            transition: transform 0.2s ease, background 0.2s ease;
+        }
+
+        .nav-links a:hover,
+        .nav-links a:focus-visible,
+        .nav-links a[aria-current="page"] {
+            background: rgba(216, 138, 30, 0.16);
+            transform: translateY(-2px);
+        }
+
+        .community-layout {
+            display: grid;
+            grid-template-columns: 0.88fr 1.12fr;
+            gap: 28px;
+            margin-top: 28px;
+            align-items: start;
+        }
+
+        .upload-panel,
+        .feed-panel,
+        .post-card,
+        .footer-shell {
+            border-radius: 32px;
+            border: 1px solid rgba(255, 255, 255, 0.72);
+            background: var(--surface);
+            box-shadow: var(--shadow);
+        }
+
+        .upload-panel {
+            position: sticky;
+            top: 20px;
+            padding: 30px;
+            background:
+                linear-gradient(180deg, rgba(255, 251, 245, 0.98), rgba(249, 238, 224, 0.96)),
+                var(--surface);
+        }
+
+        .section-tag,
+        .post-pill {
+            display: inline-flex;
+            align-items: center;
+            padding: 8px 12px;
+            border-radius: 999px;
+            background: rgba(216, 138, 30, 0.1);
+            color: var(--accent-dark);
+            font-size: 0.82rem;
+            font-weight: 800;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+        }
+
+        h1,
+        h2,
+        h3,
+        .footer-title {
+            font-family: Georgia, "Times New Roman", serif;
+        }
+
+        h1 {
+            margin-top: 16px;
+            font-size: clamp(2.35rem, 4vw, 4rem);
+            line-height: 0.96;
+        }
+
+        h1 span,
+        .feed-head h2 span {
+            color: var(--accent);
+        }
+
+        .upload-intro p,
+        .feed-head p,
+        .post-caption,
+        .comment-list p,
+        .empty-state,
+        .footer-shell p,
+        .footer-links a,
+        .footer-contact a,
+        .footer-contact span {
+            margin-top: 12px;
+            color: var(--muted);
+            line-height: 1.7;
+        }
+
+        .upload-form {
+            display: grid;
+            gap: 16px;
+            margin-top: 24px;
+        }
+
+        .field-row {
+            display: grid;
+            gap: 8px;
+        }
+
+        .field-row label {
+            font-weight: 800;
+            color: var(--text);
+        }
+
+        .field-row input,
+        .field-row textarea {
+            width: 100%;
+            border: 1px solid rgba(29, 20, 15, 0.12);
+            border-radius: 18px;
+            background: rgba(255, 255, 255, 0.82);
+            color: var(--text);
+            outline: none;
+        }
+
+        .field-row input {
+            min-height: 52px;
+            padding: 0 16px;
+        }
+
+        .field-row input[type="file"] {
+            padding: 13px 16px;
+        }
+
+        .field-row textarea {
+            min-height: 108px;
+            resize: vertical;
+            padding: 14px 16px;
+        }
+
+        .field-row input:focus,
+        .field-row textarea:focus {
+            border-color: rgba(216, 138, 30, 0.58);
+            box-shadow: 0 0 0 4px rgba(216, 138, 30, 0.13);
+        }
+
+        .media-preview {
+            min-height: 210px;
+            border-radius: 24px;
+            border: 1px dashed rgba(107, 88, 72, 0.28);
+            background:
+                linear-gradient(180deg, rgba(255, 255, 255, 0.68), rgba(255, 248, 237, 0.84)),
+                url("images/fruit-salad.png") center / cover no-repeat;
+            overflow: hidden;
+            display: grid;
+            place-items: center;
+            color: rgba(29, 20, 15, 0.64);
+            text-align: center;
+            padding: 20px;
+        }
+
+        .media-preview.has-media {
+            padding: 0;
+            background: #1c1511;
+        }
+
+        .media-preview img,
+        .media-preview video {
+            width: 100%;
+            height: 260px;
+            object-fit: cover;
+        }
+
+        .form-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            align-items: center;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 50px;
+            border: none;
+            border-radius: 999px;
+            padding: 0 22px;
+            font-weight: 800;
+            cursor: pointer;
+            transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--accent), #efae48);
+            color: #fff;
+            box-shadow: 0 14px 28px rgba(216, 138, 30, 0.22);
+        }
+
+        .btn-secondary {
+            background: rgba(36, 65, 49, 0.1);
+            color: var(--olive);
+        }
+
+        .btn:hover,
+        .btn:focus-visible {
+            transform: translateY(-2px);
+        }
+
+        .form-status {
+            color: var(--muted);
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+
+        .feed-panel {
+            padding: 30px;
+            background: rgba(255, 253, 248, 0.9);
+        }
+
+        .feed-head {
+            display: flex;
+            justify-content: space-between;
+            gap: 18px;
+            align-items: end;
+            margin-bottom: 20px;
+        }
+
+        .feed-head h2 {
+            margin-top: 12px;
+            font-size: clamp(2rem, 3vw, 3.1rem);
+            line-height: 0.98;
+        }
+
+        .feed-stats {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 10px;
+            margin-bottom: 22px;
+        }
+
+        .stat-card {
+            padding: 14px;
+            border-radius: 18px;
+            background: rgba(36, 65, 49, 0.08);
+            color: var(--olive);
+        }
+
+        .stat-card strong {
+            display: block;
+            font-size: 1.5rem;
+        }
+
+        .stat-card span {
+            font-size: 0.86rem;
+            font-weight: 800;
+        }
+
+        .feed-list {
+            display: grid;
+            gap: 18px;
+        }
+
+        .post-card {
+            overflow: hidden;
+            background: #fffaf3;
+            box-shadow: 0 18px 38px rgba(76, 45, 18, 0.1);
+        }
+
+        .post-media {
+            background: #1c1511;
+        }
+
+        .post-media img,
+        .post-media video {
+            width: 100%;
+            height: min(58vw, 430px);
+            min-height: 260px;
+            object-fit: cover;
+        }
+
+        .post-body {
+            padding: 22px;
+        }
+
+        .post-meta {
+            display: flex;
+            justify-content: space-between;
+            gap: 14px;
+            align-items: flex-start;
+        }
+
+        .post-author strong {
+            display: block;
+            font-size: 1.14rem;
+        }
+
+        .post-author span {
+            display: block;
+            margin-top: 4px;
+            color: var(--muted);
+            font-size: 0.92rem;
+        }
+
+        .post-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 18px;
+        }
+
+        .like-button.is-liked {
+            background: rgba(216, 138, 30, 0.14);
+            color: var(--accent-dark);
+        }
+
+        .comment-box {
+            margin-top: 20px;
+            padding-top: 18px;
+            border-top: 1px solid var(--line);
+        }
+
+        .comment-list {
+            display: grid;
+            gap: 10px;
+        }
+
+        .comment-item {
+            padding: 12px 14px;
+            border-radius: 16px;
+            background: rgba(255, 255, 255, 0.78);
+        }
+
+        .comment-item strong {
+            display: block;
+            font-size: 0.94rem;
+        }
+
+        .comment-item p {
+            margin-top: 4px;
+        }
+
+        .comment-form {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) auto;
+            gap: 10px;
+            margin-top: 14px;
+        }
+
+        .comment-form input {
+            min-height: 46px;
+            border: 1px solid rgba(29, 20, 15, 0.12);
+            border-radius: 999px;
+            padding: 0 16px;
+            outline: none;
+        }
+
+        .comment-form input:focus {
+            border-color: rgba(216, 138, 30, 0.58);
+            box-shadow: 0 0 0 4px rgba(216, 138, 30, 0.13);
+        }
+
+        .comment-form .btn {
+            min-height: 46px;
+        }
+
+        .empty-state {
+            padding: 26px;
+            border-radius: 24px;
+            border: 1px dashed rgba(107, 88, 72, 0.28);
+            background: rgba(255, 255, 255, 0.62);
+            text-align: center;
+        }
+
+        .footer-shell {
+            margin-top: 32px;
+            padding: 30px;
+            background: #1c1511;
+            color: #f7efe2;
+            border-color: rgba(255, 255, 255, 0.08);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr 1fr;
+            gap: 22px;
+        }
+
+        .footer-title {
+            font-size: 1.45rem;
+            color: #fff5e4;
+        }
+
+        .footer-links a,
+        .footer-contact a,
+        .footer-contact span {
+            display: block;
+            color: rgba(247, 239, 226, 0.76);
+        }
+
+        .footer-links a:hover,
+        .footer-contact a:hover {
+            color: #ffffff;
+        }
+
+        .footer-bottom {
+            margin-top: 24px;
+            padding-top: 18px;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            color: rgba(247, 239, 226, 0.58);
+            font-size: 0.94rem;
+            text-align: center;
+        }
+
+        @media (max-width: 1040px) {
+            .community-layout,
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .topbar,
+            .feed-head {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .nav-links {
+                justify-content: flex-start;
+            }
+
+            .upload-panel {
+                position: static;
+            }
+        }
+
+        @media (max-width: 720px) {
+            .page-shell {
+                width: min(100% - 20px, 1160px);
+                margin: 12px auto 24px;
+            }
+
+            .upload-panel,
+            .feed-panel,
+            .footer-shell {
+                padding: 22px;
+            }
+
+            .feed-stats,
+            .comment-form {
+                grid-template-columns: 1fr;
+            }
+
+            .post-meta {
+                flex-direction: column;
+            }
+
+            .post-media img,
+            .post-media video {
+                height: 300px;
+            }
+
+            .form-actions,
+            .btn,
+            .comment-form .btn {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page-shell">
+        <header class="topbar">
+            <div class="brand">COUPON <span>BRAND</span></div>
+            <nav class="nav-links" aria-label="Primary">
+                <a href="index.html">Home</a>
+                <a href="Menu.html">Menu</a>
+                <a href="Community.html" aria-current="page">Community</a>
+                <a href="Services.html">Services</a>
+                <a href="Contact.html">Contact</a>
+                <a href="Blog.html">Blog</a>
+                <a href="Login.html">Login</a>
+                <a href="Sign-up.html">Sign Up</a>
+            </nav>
+        </header>
+
+        <main class="community-layout">
+            <section class="upload-panel" aria-labelledby="community-title">
+                <div class="upload-intro">
+                    <div class="section-tag">User account uploads</div>
+                    <h1 id="community-title">Share your <span>Coupon moment</span>.</h1>
+                    <p>Post a photo or video from your account and join the community feed.</p>
+                </div>
+
+                <form class="upload-form" data-upload-form>
+                    <div class="field-row">
+                        <label for="account-name">Account name</label>
+                        <input id="account-name" data-account-name type="text" placeholder="Your account name" required>
+                    </div>
+
+                    <div class="field-row">
+                        <label for="post-caption">Caption</label>
+                        <textarea id="post-caption" data-post-caption placeholder="What did you order or enjoy?"></textarea>
+                    </div>
+
+                    <div class="field-row">
+                        <label for="media-upload">Photo or video</label>
+                        <input id="media-upload" data-media-upload type="file" accept="image/*,video/*" required>
+                    </div>
+
+                    <div class="media-preview" data-media-preview>
+                        <span>Preview appears here</span>
+                    </div>
+
+                    <div class="form-actions">
+                        <button class="btn btn-primary" type="submit">Publish Post</button>
+                        <button class="btn btn-secondary" data-clear-upload type="button">Clear</button>
+                    </div>
+
+                    <div class="form-status" data-form-status aria-live="polite"></div>
+                </form>
+            </section>
+
+            <section class="feed-panel" aria-labelledby="feed-title">
+                <div class="feed-head">
+                    <div>
+                        <div class="section-tag">Community feed</div>
+                        <h2 id="feed-title">Photos, videos, <span>likes</span> and comments.</h2>
+                    </div>
+                    <a class="btn btn-secondary" href="Menu.html">Back to Menu</a>
+                </div>
+
+                <div class="feed-stats" aria-label="Community totals">
+                    <div class="stat-card">
+                        <strong data-post-count>0</strong>
+                        <span>Posts</span>
+                    </div>
+                    <div class="stat-card">
+                        <strong data-like-count>0</strong>
+                        <span>Likes</span>
+                    </div>
+                    <div class="stat-card">
+                        <strong data-comment-count>0</strong>
+                        <span>Comments</span>
+                    </div>
+                </div>
+
+                <div class="feed-list" data-feed-list></div>
+                <div class="empty-state" data-empty-state hidden>No community posts yet.</div>
+            </section>
+        </main>
+
+        <footer class="footer-shell">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-title">Coupon Brand</div>
+                    <p>
+                        Fresh meals, user posts, and a more connected customer experience across the brand.
+                    </p>
+                </div>
+
+                <div class="footer-links">
+                    <div class="footer-title">Quick Links</div>
+                    <a href="index.html">Home</a>
+                    <a href="Menu.html">Menu</a>
+                    <a href="Community.html">Community</a>
+                    <a href="Services.html">Services</a>
+                    <a href="Contact.html">Contact</a>
+                    <a href="Blog.html">Blog</a>
+                </div>
+
+                <div class="footer-contact">
+                    <div class="footer-title">Contact</div>
+                    <a href="tel:+254708395295">+254 708 395 295<br>+254 713 102 597</a>
+                    <a href="mailto:info@coupon.com">info@coupon.com</a>
+                    <span>Nairobi, Kenya</span>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                &copy; 2026 Powered by Coupon Brand | All Rights Reserved.
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        const postsKey = "coupon-community-posts-v1";
+        const accountKey = "coupon-community-account-v1";
+        const maxUploadSize = 4 * 1024 * 1024;
+
+        const uploadForm = document.querySelector("[data-upload-form]");
+        const accountInput = document.querySelector("[data-account-name]");
+        const captionInput = document.querySelector("[data-post-caption]");
+        const mediaInput = document.querySelector("[data-media-upload]");
+        const mediaPreview = document.querySelector("[data-media-preview]");
+        const clearUploadButton = document.querySelector("[data-clear-upload]");
+        const formStatus = document.querySelector("[data-form-status]");
+        const feedList = document.querySelector("[data-feed-list]");
+        const emptyState = document.querySelector("[data-empty-state]");
+        const postCount = document.querySelector("[data-post-count]");
+        const likeCount = document.querySelector("[data-like-count]");
+        const commentCount = document.querySelector("[data-comment-count]");
+
+        const seedPosts = [
+            {
+                id: "seed-video",
+                account: "Coupon Kitchen",
+                caption: "Fresh prep from the kitchen before the lunch rush.",
+                mediaType: "video",
+                mediaSrc: "ChefMV.mp4",
+                likes: 24,
+                liked: false,
+                createdAt: "Featured video",
+                comments: [
+                    { account: "Amina", text: "This looks ready for a big order." }
+                ]
+            },
+            {
+                id: "seed-burger",
+                account: "Brian Eats",
+                caption: "The house burger is still the easiest favorite on the menu.",
+                mediaType: "image",
+                mediaSrc: "images/Burger3.png",
+                likes: 18,
+                liked: false,
+                createdAt: "Customer post",
+                comments: [
+                    { account: "Moraa", text: "That burger plate looks generous." },
+                    { account: "Sam", text: "Adding this to my next order." }
+                ]
+            },
+            {
+                id: "seed-fruit",
+                account: "Nairobi Bites",
+                caption: "A lighter fruit bowl after a warm afternoon meal.",
+                mediaType: "image",
+                mediaSrc: "images/fruit-salad.png",
+                likes: 11,
+                liked: false,
+                createdAt: "Community pick",
+                comments: []
+            }
+        ];
+
+        let posts = loadPosts();
+
+        function loadPosts() {
+            try {
+                const storedPosts = JSON.parse(localStorage.getItem(postsKey));
+                return Array.isArray(storedPosts) ? storedPosts : seedPosts;
+            } catch (error) {
+                return seedPosts;
+            }
+        }
+
+        function savePosts() {
+            try {
+                localStorage.setItem(postsKey, JSON.stringify(posts));
+                return true;
+            } catch (error) {
+                return false;
+            }
+        }
+
+        function setStatus(message) {
+            formStatus.textContent = message;
+        }
+
+        function updatePreview(file) {
+            mediaPreview.classList.remove("has-media");
+            mediaPreview.innerHTML = "<span>Preview appears here</span>";
+
+            if (!file) {
+                return;
+            }
+
+            if (!file.type.startsWith("image/") && !file.type.startsWith("video/")) {
+                setStatus("Choose a photo or video file.");
+                mediaInput.value = "";
+                return;
+            }
+
+            const previewUrl = URL.createObjectURL(file);
+            const previewElement = document.createElement(file.type.startsWith("video/") ? "video" : "img");
+            previewElement.src = previewUrl;
+
+            if (previewElement.tagName === "VIDEO") {
+                previewElement.controls = true;
+                previewElement.muted = true;
+            } else {
+                previewElement.alt = "Selected upload preview";
+            }
+
+            mediaPreview.innerHTML = "";
+            mediaPreview.classList.add("has-media");
+            mediaPreview.append(previewElement);
+        }
+
+        function createMediaElement(post) {
+            const media = document.createElement(post.mediaType === "video" ? "video" : "img");
+            media.src = post.mediaSrc;
+
+            if (post.mediaType === "video") {
+                media.controls = true;
+                media.preload = "metadata";
+            } else {
+                media.alt = post.caption || `${post.account} upload`;
+            }
+
+            return media;
+        }
+
+        function createComment(comment) {
+            const item = document.createElement("div");
+            item.className = "comment-item";
+
+            const author = document.createElement("strong");
+            author.textContent = comment.account;
+
+            const text = document.createElement("p");
+            text.textContent = comment.text;
+
+            item.append(author, text);
+            return item;
+        }
+
+        function createPostCard(post) {
+            const article = document.createElement("article");
+            article.className = "post-card";
+
+            const mediaWrap = document.createElement("div");
+            mediaWrap.className = "post-media";
+            mediaWrap.append(createMediaElement(post));
+
+            const body = document.createElement("div");
+            body.className = "post-body";
+
+            const meta = document.createElement("div");
+            meta.className = "post-meta";
+
+            const author = document.createElement("div");
+            author.className = "post-author";
+
+            const account = document.createElement("strong");
+            account.textContent = post.account;
+
+            const time = document.createElement("span");
+            time.textContent = post.createdAt;
+
+            author.append(account, time);
+
+            const pill = document.createElement("span");
+            pill.className = "post-pill";
+            pill.textContent = post.mediaType;
+
+            meta.append(author, pill);
+
+            const caption = document.createElement("p");
+            caption.className = "post-caption";
+            caption.textContent = post.caption || "Shared with the Coupon Brand community.";
+
+            const actions = document.createElement("div");
+            actions.className = "post-actions";
+
+            const likeButton = document.createElement("button");
+            likeButton.className = `btn btn-secondary like-button${post.liked ? " is-liked" : ""}`;
+            likeButton.type = "button";
+            likeButton.dataset.likePost = post.id;
+            likeButton.textContent = `${post.liked ? "Liked" : "Like"} (${post.likes})`;
+
+            actions.append(likeButton);
+
+            const commentBox = document.createElement("div");
+            commentBox.className = "comment-box";
+
+            const commentList = document.createElement("div");
+            commentList.className = "comment-list";
+
+            if (post.comments.length === 0) {
+                const emptyComment = document.createElement("p");
+                emptyComment.className = "post-caption";
+                emptyComment.textContent = "No comments yet.";
+                commentList.append(emptyComment);
+            } else {
+                post.comments.forEach((comment) => commentList.append(createComment(comment)));
+            }
+
+            const commentForm = document.createElement("form");
+            commentForm.className = "comment-form";
+            commentForm.dataset.commentPost = post.id;
+
+            const commentInput = document.createElement("input");
+            commentInput.type = "text";
+            commentInput.placeholder = "Write a comment";
+            commentInput.required = true;
+
+            const commentButton = document.createElement("button");
+            commentButton.className = "btn btn-primary";
+            commentButton.type = "submit";
+            commentButton.textContent = "Comment";
+
+            commentForm.append(commentInput, commentButton);
+            commentBox.append(commentList, commentForm);
+            body.append(meta, caption, actions, commentBox);
+            article.append(mediaWrap, body);
+
+            return article;
+        }
+
+        function renderPosts() {
+            feedList.innerHTML = "";
+            emptyState.hidden = posts.length > 0;
+
+            posts.forEach((post) => feedList.append(createPostCard(post)));
+
+            postCount.textContent = posts.length;
+            likeCount.textContent = posts.reduce((total, post) => total + post.likes, 0);
+            commentCount.textContent = posts.reduce((total, post) => total + post.comments.length, 0);
+        }
+
+        function fileToDataUrl(file) {
+            return new Promise((resolve, reject) => {
+                const reader = new FileReader();
+                reader.onload = () => resolve(reader.result);
+                reader.onerror = reject;
+                reader.readAsDataURL(file);
+            });
+        }
+
+        mediaInput.addEventListener("change", () => {
+            setStatus("");
+            updatePreview(mediaInput.files[0]);
+        });
+
+        accountInput.value = localStorage.getItem(accountKey) || "";
+
+        accountInput.addEventListener("input", () => {
+            localStorage.setItem(accountKey, accountInput.value.trim());
+        });
+
+        uploadForm.addEventListener("submit", async (event) => {
+            event.preventDefault();
+
+            const file = mediaInput.files[0];
+            const account = accountInput.value.trim();
+            const caption = captionInput.value.trim();
+
+            if (!account || !file) {
+                setStatus("Add your account name and media file.");
+                return;
+            }
+
+            if (!file.type.startsWith("image/") && !file.type.startsWith("video/")) {
+                setStatus("Choose a photo or video file.");
+                return;
+            }
+
+            if (file.size > maxUploadSize) {
+                setStatus("Choose a file under 4 MB so this browser can save it.");
+                return;
+            }
+
+            setStatus("Publishing...");
+
+            const mediaSrc = await fileToDataUrl(file);
+            const newPost = {
+                id: `post-${Date.now()}`,
+                account,
+                caption,
+                mediaType: file.type.startsWith("video/") ? "video" : "image",
+                mediaSrc,
+                likes: 0,
+                liked: false,
+                createdAt: new Date().toLocaleString([], { month: "short", day: "numeric", hour: "2-digit", minute: "2-digit" }),
+                comments: []
+            };
+
+            posts = [newPost, ...posts];
+            localStorage.setItem(accountKey, account);
+            const saved = savePosts();
+            renderPosts();
+            uploadForm.reset();
+            accountInput.value = account;
+            updatePreview();
+            setStatus(saved ? "Post published." : "Post published for this session. Browser storage is full.");
+        });
+
+        clearUploadButton.addEventListener("click", () => {
+            const account = accountInput.value;
+            uploadForm.reset();
+            accountInput.value = account;
+            updatePreview();
+            setStatus("");
+        });
+
+        feedList.addEventListener("click", (event) => {
+            const likeButton = event.target.closest("[data-like-post]");
+
+            if (!likeButton) {
+                return;
+            }
+
+            const post = posts.find((item) => item.id === likeButton.dataset.likePost);
+
+            if (!post) {
+                return;
+            }
+
+            post.liked = !post.liked;
+            post.likes += post.liked ? 1 : -1;
+            savePosts();
+            renderPosts();
+        });
+
+        feedList.addEventListener("submit", (event) => {
+            const commentForm = event.target.closest("[data-comment-post]");
+
+            if (!commentForm) {
+                return;
+            }
+
+            event.preventDefault();
+
+            const post = posts.find((item) => item.id === commentForm.dataset.commentPost);
+            const input = commentForm.querySelector("input");
+            const commentText = input.value.trim();
+            const account = accountInput.value.trim() || "Guest";
+
+            if (!post || !commentText) {
+                return;
+            }
+
+            post.comments.push({ account, text: commentText });
+            localStorage.setItem(accountKey, accountInput.value.trim());
+            savePosts();
+            renderPosts();
+        });
+
+        renderPosts();
+    </script>
+</body>
+</html>

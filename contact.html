@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Coupon Brand</title>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5979536587895968"
+     crossorigin="anonymous"></script>
+    <style>
+        
+        :root {
+            --bg: #f7f1e8;
+            --surface: #fffaf3;
+            --surface-strong: #ffffff;
+            --text: #1f1b16;
+            --muted: #6e6254;
+            --accent: #d96b1f;
+            --accent-dark: #9d4710;
+            --line: rgba(31, 27, 22, 0.12);
+            --shadow: 0 24px 50px rgba(92, 56, 24, 0.16);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            color: var(--text);
+            background:
+                radial-gradient(circle at top right, rgba(255, 198, 133, 0.38), transparent 34%),
+                linear-gradient(180deg, #fff8ef 0%, #f4ecdf 100%);
+            min-height: 100vh;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .page-shell {
+            width: min(1120px, calc(100% - 32px));
+            margin: 24px auto 40px;
+        }
+
+        .topbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px;
+            padding: 18px 22px;
+            background: rgba(255, 250, 243, 0.82);
+            border: 1px solid rgba(255, 255, 255, 0.75);
+            border-radius: 24px;
+            backdrop-filter: blur(14px);
+            box-shadow: 0 16px 32px rgba(84, 54, 22, 0.08);
+        }
+
+        .brand {
+            font-size: 1.15rem;
+            font-weight: 800;
+            letter-spacing: 0.22em;
+        }
+
+        .brand span {
+            color: var(--accent);
+        }
+
+        .nav-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: flex-end;
+            gap: 10px;
+        }
+
+        .nav-links a {
+            padding: 10px 16px;
+            border-radius: 999px;
+            background: rgba(217, 107, 31, 0.08);
+            color: var(--accent-dark);
+            font-size: 0.95rem;
+            font-weight: 700;
+            transition: transform 0.2s ease, background 0.2s ease;
+        }
+
+        .nav-links a:hover,
+        .nav-links a:focus-visible,
+        .nav-links a[aria-current="page"] {
+            background: rgba(217, 107, 31, 0.18);
+            transform: translateY(-2px);
+        }
+
+        .hero {
+            display: grid;
+            grid-template-columns: 1.08fr 0.92fr;
+            gap: 28px;
+            margin-top: 28px;
+            align-items: stretch;
+        }
+
+        .hero-copy,
+        .hero-panel,
+        .contact-card,
+        .channel-card,
+        .visit-card,
+        .cta-panel {
+            background: var(--surface-strong);
+            border: 1px solid rgba(255, 255, 255, 0.8);
+            border-radius: 30px;
+            box-shadow: var(--shadow);
+        }
+
+        .hero-copy {
+            padding: 44px;
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 16px;
+            border-radius: 999px;
+            background: rgba(217, 107, 31, 0.1);
+            color: var(--accent-dark);
+            font-size: 0.85rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+
+        h1 {
+            margin-top: 22px;
+            font-size: clamp(2.4rem, 4vw, 4.4rem);
+            line-height: 0.98;
+        }
+
+        h1 span,
+        .section-head h2 span {
+            color: var(--accent);
+        }
+
+        .hero-copy p {
+            margin-top: 20px;
+            max-width: 560px;
+            color: var(--muted);
+            font-size: 1.05rem;
+            line-height: 1.7;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin-top: 30px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 50px;
+            padding: 0 22px;
+            border-radius: 999px;
+            font-weight: 700;
+            transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--accent), #f3923d);
+            color: #fff;
+            box-shadow: 0 14px 30px rgba(217, 107, 31, 0.28);
+        }
+
+        .btn-secondary {
+            background: #f4e5d4;
+            color: var(--accent-dark);
+        }
+
+        .btn:hover,
+        .btn:focus-visible {
+            transform: translateY(-2px);
+        }
+
+        .hero-panel {
+            padding: 22px;
+            display: flex;
+            align-items: stretch;
+        }
+
+        .panel-visual {
+            width: 100%;
+            min-height: 430px;
+            border-radius: 24px;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            background:
+                linear-gradient(180deg, rgba(19, 13, 9, 0.24), rgba(19, 13, 9, 0.72)),
+                url("images/fruit-salad.png") center/cover;
+            color: #fff;
+        }
+
+        .panel-note {
+            max-width: 280px;
+            padding: 18px 20px;
+            border-radius: 22px;
+            background: rgba(255, 250, 243, 0.9);
+            color: var(--text);
+        }
+
+        .panel-note strong,
+        .panel-summary strong {
+            display: block;
+            margin-bottom: 8px;
+            font-size: 1.05rem;
+        }
+
+        .panel-summary {
+            align-self: flex-end;
+            max-width: 300px;
+            padding: 20px;
+            border-radius: 24px;
+            background: rgba(22, 17, 13, 0.62);
+            backdrop-filter: blur(10px);
+        }
+
+        .section-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: end;
+            gap: 18px;
+            margin: 56px 0 22px;
+        }
+
+        .section-head h2 {
+            font-size: clamp(1.8rem, 3vw, 2.8rem);
+        }
+
+        .section-head p {
+            max-width: 470px;
+            color: var(--muted);
+            line-height: 1.6;
+        }
+
+        .contact-grid,
+        .channels-grid,
+        .visit-grid {
+            display: grid;
+            gap: 22px;
+        }
+
+        .contact-grid {
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+        }
+
+        .channels-grid,
+        .visit-grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            margin-top: 22px;
+        }
+
+        .contact-card,
+        .channel-card,
+        .visit-card {
+            padding: 28px;
+        }
+
+        .label {
+            display: inline-flex;
+            margin-bottom: 16px;
+            padding: 8px 12px;
+            border-radius: 999px;
+            background: rgba(217, 107, 31, 0.1);
+            color: var(--accent-dark);
+            font-size: 0.84rem;
+            font-weight: 700;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+        }
+
+        .contact-card h3,
+        .channel-card h3,
+        .visit-card h3 {
+            font-size: 1.28rem;
+        }
+
+        .contact-card p,
+        .channel-card p,
+        .visit-card p,
+        .visit-card li,
+        .cta-panel p {
+            margin-top: 12px;
+            color: var(--muted);
+            line-height: 1.7;
+        }
+
+        .contact-card a,
+        .channel-card a {
+            display: inline-block;
+            margin-top: 18px;
+            color: var(--accent-dark);
+            font-weight: 700;
+        }
+
+        .visit-card ul {
+            margin-top: 14px;
+            padding-left: 18px;
+        }
+
+        .visit-card li + li {
+            margin-top: 8px;
+        }
+
+        .cta-panel {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 22px;
+            margin-top: 56px;
+            padding: 32px;
+            background:
+                linear-gradient(135deg, rgba(255, 181, 110, 0.26), rgba(255, 255, 255, 0.94)),
+                var(--surface-strong);
+        }
+
+        .cta-panel h2 {
+            font-size: clamp(1.8rem, 3vw, 2.6rem);
+            margin-bottom: 10px;
+        }
+
+        .cta-panel .btn-primary {
+            white-space: nowrap;
+        }
+
+        @media (max-width: 960px) {
+            .hero,
+            .contact-grid,
+            .channels-grid,
+            .visit-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .topbar,
+            .section-head,
+            .cta-panel {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .nav-links {
+                justify-content: flex-start;
+            }
+        }
+
+        @media (max-width: 640px) {
+            .page-shell {
+                width: min(100% - 20px, 1120px);
+                margin: 12px auto 26px;
+            }
+
+            .hero-copy,
+            .contact-card,
+            .channel-card,
+            .visit-card,
+            .cta-panel {
+                padding: 22px;
+            }
+
+            .panel-visual {
+                min-height: 340px;
+            }
+
+            h1 {
+                font-size: 2.3rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page-shell">
+        <header class="topbar">
+            <div class="brand">COUPON <span>BRAND</span></div>
+            <nav class="nav-links" aria-label="Primary">
+                <a href="index.html">Home</a>
+                <a href="Menu.html">Menu</a>
+                <a href="Services.html">Services</a>
+                <a href="Contact.html" aria-current="page">Contact</a>
+                <a href="Blog.html">Blog</a>
+                <a href="Login.html">Login</a>
+                <a href="Sign-up.html">Sign Up</a>
+            </nav>
+        </header>
+
+        <main>
+            <section class="hero">
+                <div class="hero-copy">
+                    <div class="eyebrow">Reach out any time</div>
+                    <h1>Let us help with your <span>next order</span> or event.</h1>
+                    <p>
+                        Whether you need a quick delivery update, catering support, or details about the
+                        menu, the Coupon Brand team is ready to respond with fast and friendly service.
+                    </p>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="tel:+254708395295">Call Now</a>
+                        <a class="btn btn-secondary" href="mailto:info@coupon.com">Send Email</a>
+                    </div>
+                </div>
+
+                <div class="hero-panel">
+                    <div class="panel-visual">
+                        <div class="panel-note">
+                            <strong>Best for quick help</strong>
+                            Use the direct phone line for delivery updates, reservations, and last-minute order changes.
+                        </div>
+
+                        <div class="panel-summary">
+                            <strong>Serving Nairobi with fresh food and dependable support</strong>
+                            Order for everyday meals, corporate lunch setups, and special events with one contact point.
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <div class="section-head">
+                    <div>
+                        <h2>Contact <span>details</span></h2>
+                    </div>
+                    <p>
+                        Choose the channel that fits your request best and we will help you move from idea
+                        to order without unnecessary delays.
+                    </p>
+                </div>
+
+                <div class="contact-grid">
+                    <article class="contact-card">
+                        <div class="label">Phone</div>
+                        <h3>Call our team directly</h3>
+                        <p>Speak with us about menu questions, order updates, and group meal planning.</p>
+                        <a href="tel:+254708395295">+254 708 395 295<br>+254 713 102 597</a>
+                    </article>
+
+                    <article class="contact-card">
+                        <div class="label">Email</div>
+                        <h3>Send a detailed request</h3>
+                        <p>Best for catering ideas, partnership inquiries, or anything that needs more detail.</p>
+                        <a href="mailto:info@coupon.com">info@coupon.com</a>
+                    </article>
+
+                    <article class="contact-card">
+                        <div class="label">Location</div>
+                        <h3>Find us in the city</h3>
+                        <p>Visit us in Nairobi, Kenya for dine-in service, direct collection, or quick order support.</p>
+                        <a href="https://maps.google.com/?q=Nairobi,Kenya">Nairobi, Kenya</a>
+                    </article>
+                </div>
+            </section>
+
+            <section>
+                <div class="section-head">
+                    <div>
+                        <h2>What can we help with?</h2>
+                    </div>
+                    <p>
+                        Our contact team supports both day-to-day food orders and larger service requests
+                        for teams, families, and events.
+                    </p>
+                </div>
+
+                <div class="channels-grid">
+                    <article class="channel-card">
+                        <div class="label">Orders</div>
+                        <h3>Delivery and pickup support</h3>
+                        <p>
+                            Reach out for menu guidance, order timing, pickup coordination, or help
+                            selecting the right meal combination for the day.
+                        </p>
+                        <a href="Menu.html">Browse the menu</a>
+                    </article>
+
+                    <article class="channel-card">
+                        <div class="label">Events</div>
+                        <h3>Catering and group bookings</h3>
+                        <p>
+                            Planning a birthday, office lunch, or meeting? Contact us early and we can help
+                            shape a package that matches your guest count and service needs.
+                        </p>
+                        <a href="Services.html">View our services</a>
+                    </article>
+                </div>
+            </section>
+
+            <section>
+                <div class="section-head">
+                    <div>
+                        <h2>Visit or message with confidence</h2>
+                    </div>
+                    <p>
+                        A few simple steps make it easier to get a fast response and a smoother ordering experience.
+                    </p>
+                </div>
+
+                <div class="visit-grid">
+                    <article class="visit-card">
+                        <div class="label">Before you contact us</div>
+                        <h3>Helpful details to include</h3>
+                        <ul>
+                            <li>Your preferred meal or service type</li>
+                            <li>The delivery, pickup, or event date</li>
+                            <li>Your estimated number of guests if ordering for a group</li>
+                        </ul>
+                    </article>
+
+                    <article class="visit-card">
+                        <div class="label">Fast response</div>
+                        <h3>Best ways to reach us</h3>
+                        <p>
+                            Phone is ideal for immediate support, while email works best for event planning,
+                            detailed requests, and business conversations that need written follow-up.
+                        </p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="cta-panel">
+                <div>
+                    <h2>Ready to order something fresh?</h2>
+                    <p>
+                        Start with the menu, then contact us if you want help customizing an order,
+                        planning for a group, or confirming service details.
+                    </p>
+                </div>
+                <a class="btn btn-primary" href="Menu.html">Go to Menu</a>
+            </section>
+        </main>
+    </div>
+</body>
+</html>

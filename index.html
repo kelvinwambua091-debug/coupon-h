@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coupon Brand | Home</title>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5979536587895968"
+     crossorigin="anonymous"></script>
+    <style>
+        :root {
+            --bg: #f7efe2;
+            --surface: rgba(255, 251, 245, 0.88);
+            --surface-strong: #fffdf8;
+            --text: #1d140f;
+            --muted: #6b5848;
+            --accent: #d88a1e;
+            --accent-dark: #8b4f13;
+            --olive: #244131;
+            --line: rgba(33, 20, 13, 0.1);
+            --shadow: 0 24px 60px rgba(76, 45, 18, 0.14);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            min-height: 100vh;
+            font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande", sans-serif;
+            color: var(--text);
+            background:
+                radial-gradient(circle at 12% 12%, rgba(255, 201, 120, 0.34), transparent 30%),
+                radial-gradient(circle at 88% 20%, rgba(36, 65, 49, 0.12), transparent 26%),
+                linear-gradient(180deg, #fff8ed 0%, #f7efe2 52%, #f2e6d8 100%);
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        img {
+            display: block;
+            max-width: 100%;
+        }
+
+        .page-shell {
+            width: min(1160px, calc(100% - 32px));
+            margin: 20px auto 40px;
+        }
+
+        .topbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 18px;
+            padding: 18px 22px;
+            border: 1px solid rgba(255, 255, 255, 0.72);
+            border-radius: 26px;
+            background: rgba(255, 250, 244, 0.82);
+            backdrop-filter: blur(14px);
+            box-shadow: 0 18px 40px rgba(85, 52, 21, 0.08);
+            position: sticky;
+            top: 12px;
+            z-index: 20;
+        }
+
+        .brand {
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 1.3rem;
+            font-weight: 700;
+            letter-spacing: 0.18em;
+        }
+
+        .brand span {
+            color: var(--accent);
+        }
+
+        .nav-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: flex-end;
+            gap: 10px;
+        }
+
+        .nav-links a {
+            padding: 10px 16px;
+            border-radius: 999px;
+            color: var(--accent-dark);
+            background: rgba(216, 138, 30, 0.08);
+            font-size: 0.95rem;
+            font-weight: 700;
+            transition: transform 0.2s ease, background 0.2s ease;
+        }
+
+        .nav-links a:hover,
+        .nav-links a:focus-visible,
+        .nav-links a[aria-current="page"] {
+            background: rgba(216, 138, 30, 0.16);
+            transform: translateY(-2px);
+        }
+
+        .hero {
+            display: grid;
+            grid-template-columns: 1.03fr 0.97fr;
+            gap: 28px;
+            align-items: stretch;
+            margin-top: 28px;
+        }
+
+        .hero-copy,
+        .hero-visual,
+        .highlight-card,
+        .specialty-card,
+        .journey-card,
+        .cta-panel,
+        .footer-shell {
+            border: 1px solid rgba(255, 255, 255, 0.72);
+            border-radius: 32px;
+            background: var(--surface-strong);
+            box-shadow: var(--shadow);
+        }
+
+        .hero-copy {
+            padding: 48px;
+            background:
+                linear-gradient(160deg, rgba(255, 250, 244, 0.98), rgba(247, 234, 214, 0.94)),
+                var(--surface-strong);
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 16px;
+            border-radius: 999px;
+            background: rgba(216, 138, 30, 0.12);
+            color: var(--accent-dark);
+            font-size: 0.83rem;
+            font-weight: 800;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+
+        h1,
+        h2,
+        h3,
+        .hero-stat strong,
+        .footer-title {
+            font-family: Georgia, "Times New Roman", serif;
+        }
+
+        .hero-copy h1 {
+            margin-top: 22px;
+            font-size: clamp(2.8rem, 5vw, 5.2rem);
+            line-height: 0.94;
+            max-width: 680px;
+        }
+
+        .hero-copy h1 span,
+        .section-head h2 span,
+        .specialty-card h2 span {
+            color: var(--accent);
+        }
+
+        .hero-copy p {
+            max-width: 590px;
+            margin-top: 22px;
+            color: var(--muted);
+            font-size: 1.06rem;
+            line-height: 1.75;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin-top: 30px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 52px;
+            padding: 0 22px;
+            border-radius: 999px;
+            font-weight: 800;
+            transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #d88a1e, #f0b24f);
+            color: #fff;
+            box-shadow: 0 16px 32px rgba(216, 138, 30, 0.28);
+        }
+
+        .btn-secondary {
+            background: rgba(36, 65, 49, 0.1);
+            color: var(--olive);
+        }
+
+        .btn:hover,
+        .btn:focus-visible {
+            transform: translateY(-2px);
+        }
+
+        .hero-pills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 22px;
+        }
+
+        .hero-pills span {
+            padding: 10px 14px;
+            border-radius: 999px;
+            background: rgba(29, 20, 15, 0.05);
+            color: var(--text);
+            font-size: 0.9rem;
+            font-weight: 700;
+        }
+
+        .hero-stats {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 14px;
+            margin-top: 30px;
+        }
+
+        .hero-stat {
+            padding: 18px;
+            border-radius: 22px;
+            background: rgba(255, 255, 255, 0.66);
+            border: 1px solid rgba(29, 20, 15, 0.06);
+        }
+
+        .hero-stat strong {
+            display: block;
+            font-size: 1.4rem;
+            color: var(--accent-dark);
+        }
+
+        .hero-stat span {
+            display: block;
+            margin-top: 8px;
+            color: var(--muted);
+            font-size: 0.92rem;
+            line-height: 1.45;
+        }
+
+        .hero-visual {
+            padding: 22px;
+            display: flex;
+            align-items: stretch;
+        }
+
+        .hero-frame {
+            position: relative;
+            width: 100%;
+            min-height: 620px;
+            overflow: hidden;
+            border-radius: 26px;
+            background:
+                linear-gradient(180deg, rgba(16, 12, 9, 0.08) 0%, rgba(16, 12, 9, 0.78) 100%),
+                url("images/kebab1.png") center 76% / cover no-repeat;
+        }
+
+        .hero-frame::before {
+            content: "";
+            position: absolute;
+            inset: 18px;
+            border: 1px solid rgba(255, 255, 255, 0.28);
+            border-radius: 22px;
+        }
+
+        .hero-badge,
+        .hero-note {
+            position: absolute;
+            left: 22px;
+            right: 22px;
+            padding: 18px 20px;
+            border-radius: 24px;
+        }
+
+        .hero-badge {
+            top: 22px;
+            max-width: 250px;
+            background: rgba(255, 250, 244, 0.9);
+            color: var(--text);
+        }
+
+        .hero-note {
+            bottom: 22px;
+            background: rgba(17, 14, 11, 0.62);
+            color: #fef8f0;
+            backdrop-filter: blur(10px);
+        }
+
+        .hero-badge strong,
+        .hero-note strong {
+            display: block;
+            margin-bottom: 6px;
+            font-size: 1.02rem;
+        }
+
+        .section-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: end;
+            gap: 18px;
+            margin: 56px 0 22px;
+        }
+
+        .section-head h2 {
+            font-size: clamp(2rem, 3vw, 3rem);
+        }
+
+        .section-head p {
+            max-width: 480px;
+            color: var(--muted);
+            line-height: 1.7;
+        }
+
+        .highlights-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 22px;
+        }
+
+        .highlight-card {
+            padding: 28px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .highlight-card::after {
+            content: "";
+            position: absolute;
+            right: -40px;
+            bottom: -40px;
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background: rgba(216, 138, 30, 0.08);
+        }
+
+        .highlight-card .label,
+        .journey-card .label {
+            display: inline-flex;
+            margin-bottom: 16px;
+            padding: 8px 12px;
+            border-radius: 999px;
+            background: rgba(216, 138, 30, 0.1);
+            color: var(--accent-dark);
+            font-size: 0.82rem;
+            font-weight: 800;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+        }
+
+        .highlight-card h3,
+        .journey-card h3 {
+            font-size: 1.42rem;
+        }
+
+        .highlight-card p,
+        .journey-card p,
+        .specialty-copy p,
+        .footer-shell p,
+        .footer-links a,
+        .footer-contact a,
+        .footer-contact span {
+            margin-top: 12px;
+            color: var(--muted);
+            line-height: 1.7;
+        }
+
+        .specialty-layout {
+            display: grid;
+            grid-template-columns: 1.02fr 0.98fr;
+            gap: 22px;
+            margin-top: 22px;
+        }
+
+        .specialty-card {
+            padding: 24px;
+            display: grid;
+            grid-template-columns: 0.9fr 1.1fr;
+            gap: 24px;
+            align-items: center;
+        }
+
+        .specialty-media {
+            padding: 20px;
+            border-radius: 26px;
+            background:
+                radial-gradient(circle at top left, rgba(255, 218, 140, 0.56), transparent 42%),
+                linear-gradient(180deg, #fffaf1 0%, #f3e3bc 100%);
+            min-height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .specialty-media img {
+            width: min(100%, 330px);
+            filter: drop-shadow(0 18px 24px rgba(70, 48, 19, 0.16));
+        }
+
+        .specialty-copy h2 {
+            font-size: clamp(2rem, 3vw, 3rem);
+            line-height: 1;
+        }
+
+        .specialty-list {
+            margin-top: 18px;
+            display: grid;
+            gap: 12px;
+        }
+
+        .specialty-list li {
+            list-style: none;
+            padding-left: 18px;
+            position: relative;
+            color: var(--muted);
+            line-height: 1.65;
+        }
+
+        .specialty-list li::before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 11px;
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--accent);
+        }
+
+        .journey-grid {
+            display: grid;
+            gap: 22px;
+        }
+
+        .journey-card {
+            padding: 28px;
+            min-height: 100%;
+        }
+
+        .journey-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin-top: 18px;
+            color: var(--accent-dark);
+            font-weight: 800;
+        }
+
+        .cta-panel {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 22px;
+            margin-top: 56px;
+            padding: 34px;
+            background:
+                linear-gradient(135deg, rgba(255, 188, 97, 0.26), rgba(255, 255, 255, 0.96)),
+                var(--surface-strong);
+        }
+
+        .cta-panel h2 {
+            font-size: clamp(2rem, 3vw, 3rem);
+            margin-bottom: 10px;
+        }
+
+        .cta-panel p {
+            max-width: 560px;
+            color: var(--muted);
+            line-height: 1.7;
+        }
+
+        .footer-shell {
+            margin-top: 32px;
+            padding: 30px;
+            background: #1c1511;
+            color: #f7efe2;
+            border-color: rgba(255, 255, 255, 0.08);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr 1fr;
+            gap: 22px;
+        }
+
+        .footer-title {
+            font-size: 1.5rem;
+            color: #fff5e4;
+        }
+
+        .footer-links a,
+        .footer-contact a,
+        .footer-contact span {
+            display: block;
+            color: rgba(247, 239, 226, 0.76);
+        }
+
+        .footer-links a:hover,
+        .footer-contact a:hover {
+            color: #ffffff;
+        }
+
+        .footer-bottom {
+            margin-top: 24px;
+            padding-top: 18px;
+            border-top: 1px solid rgba(255, 255, 255, 0.08);
+            color: rgba(247, 239, 226, 0.58);
+            font-size: 0.94rem;
+            text-align: center;
+        }
+
+        .animate-rise {
+            opacity: 0;
+            transform: translateY(20px);
+            animation: riseIn 0.8s ease forwards;
+        }
+
+        .delay-1 { animation-delay: 0.08s; }
+        .delay-2 { animation-delay: 0.16s; }
+        .delay-3 { animation-delay: 0.24s; }
+        .delay-4 { animation-delay: 0.32s; }
+        .delay-5 { animation-delay: 0.4s; }
+
+        @keyframes riseIn {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 1024px) {
+            .hero,
+            .specialty-layout,
+            .specialty-card,
+            .highlights-grid,
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-stats {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-frame {
+                min-height: 540px;
+            }
+
+            .cta-panel,
+            .section-head,
+            .topbar {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .nav-links {
+                justify-content: flex-start;
+            }
+        }
+
+        @media (max-width: 720px) {
+            .page-shell {
+                width: min(100% - 20px, 1160px);
+                margin: 12px auto 24px;
+            }
+
+            .hero-copy,
+            .highlight-card,
+            .specialty-card,
+            .journey-card,
+            .cta-panel,
+            .footer-shell {
+                padding: 22px;
+            }
+
+            .hero-copy h1 {
+                font-size: 2.55rem;
+            }
+
+            .hero-frame {
+                min-height: 420px;
+                background-position: center 82%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page-shell">
+        <header class="topbar animate-rise">
+            <div class="brand">COUPON <span>BRAND</span></div>
+            <nav class="nav-links" aria-label="Primary">
+                <a href="index.html"aria-current="page">Home</a>
+                <a href="Menu.html">Menu</a>
+                 <a href="Community.html">Community</a>
+                <a href="Services.html">Services</a>
+                <a href="Contact.html">Contact</a>
+                <a href="Blog.html">Blog</a>
+                <a href="Login.html">Login</a>
+                <a href="Sign-up.html">Sign Up</a>
+            </nav>
+        </header>
+
+        <main>
+            <section class="hero">
+                <div class="hero-copy animate-rise delay-1">
+                    <div class="eyebrow">Fresh plates and bee-crafted specials</div>
+                    <h1>One landing page for <span>bold flavor</span> and natural goodness.</h1>
+                    <p>
+                        Coupon Brand brings together signature kebab plates, event-ready food service,
+                        and standout bee products in one warm, polished experience. From everyday cravings
+                        to specialty wellness picks, this is where your next favorite order starts.
+                    </p>
+
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="Menu.html">Order from Menu</a>
+                        <a class="btn btn-secondary" href="Services.html">View Services</a>
+                    </div>
+
+                    <div class="hero-pills">
+                        <span>Nairobi-based service</span>
+                        <span>Fast support for events</span>
+                        <span>Honey and specialty products</span>
+                    </div>
+
+                    <div class="hero-stats">
+                        <div class="hero-stat">
+                            <strong>2 worlds</strong>
+                            <span>Hot meals and bee-crafted products presented in one clear brand story.</span>
+                        </div>
+                        <div class="hero-stat">
+                            <strong>Quick paths</strong>
+                            <span>Move straight to the menu, services, or contact page without hunting around.</span>
+                        </div>
+                        <div class="hero-stat">
+                            <strong>Made to impress</strong>
+                            <span>A cleaner first impression for visitors arriving on mobile or desktop.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hero-visual animate-rise delay-2">
+                    <div class="hero-frame" role="img" aria-label="Featured kebab plate from Coupon Brand">
+                        <div class="hero-badge">
+                            <strong>Signature plate</strong>
+                            Crafted presentation with a rich, premium dining feel.
+                        </div>
+                        <div class="hero-note">
+                            <strong>Designed around your last image</strong>
+                            Kebab imagery now drives the main first impression and gives the page a stronger landing-page focus.
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <div class="section-head">
+                    <div>
+                        <h2>Why this landing page <span>works harder</span></h2>
+                    </div>
+                    <p>
+                        The page now leads with one strong message, gives visitors a visual anchor right away,
+                        and introduces your two most distinctive offers without the clutter of the old layout.
+                    </p>
+                </div>
+
+                <div class="highlights-grid">
+                    <article class="highlight-card animate-rise delay-2">
+                        <div class="label">Food</div>
+                        <h3>Restaurant energy from the first scroll</h3>
+                        <p>
+                            The hero image puts the plated meal front and center so the homepage feels like
+                            a true food brand instead of a simple list of cards.
+                        </p>
+                    </article>
+
+                    <article class="highlight-card animate-rise delay-3">
+                        <div class="label">Brand</div>
+                        <h3>A clearer story for mixed offerings</h3>
+                        <p>
+                            Food service and bee products now feel intentional together, with each one given
+                            its own space instead of competing inside one crowded grid.
+                        </p>
+                    </article>
+
+                    <article class="highlight-card animate-rise delay-4">
+                        <div class="label">Action</div>
+                        <h3>Better paths to the pages that matter</h3>
+                        <p>
+                            Visitors can immediately order, explore services, contact the team, or go deeper
+                            into the bee-product side of the brand.
+                        </p>
+                    </article>
+                </div>
+            </section>
+
+            <section>
+                <div class="section-head">
+                    <div>
+                        <h2>Featured specialty: <span>Bee products</span></h2>
+                    </div>
+                    <p>
+                        Your first image has a very different personality from the food visuals, so it works
+                        best as a specialty spotlight instead of competing with the hero.
+                    </p>
+                </div>
+
+                <div class="specialty-layout">
+                    <article class="specialty-card animate-rise delay-3">
+                        <div class="specialty-media">
+                            <img src="images/Beeproducts.png" alt="Coupon Brand bee products poster">
+                        </div>
+
+                        <div class="specialty-copy">
+                            <h2>Honey and wellness, given a <span>premium spotlight</span></h2>
+                            <p>
+                                The bee-products range now feels curated instead of tucked into a small card.
+                                This section gives visitors a second reason to stay on the page after the
+                                hero pulls them in.
+                            </p>
+
+                            <ul class="specialty-list">
+                                <li>Perfect for showcasing natural products beside prepared meals</li>
+                                <li>Warm color direction that matches the honey artwork naturally</li>
+                                <li>Direct link to the explore page for deeper product interest</li>
+                            </ul>
+
+                            <div class="hero-actions">
+                                <a class="btn btn-primary" href="Explore.html">Explore Bee Products</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <div class="journey-grid">
+                        <article class="journey-card animate-rise delay-4">
+                            <div class="label">Menu path</div>
+                            <h3>Ready for the main order?</h3>
+                            <p>
+                                Move directly into the menu page for burgers, drinks, and other signature dishes
+                                without needing to scroll through product cards first.
+                            </p>
+                            <a class="journey-link" href="Menu.html">Open the menu</a>
+                        </article>
+
+                        <article class="journey-card animate-rise delay-5">
+                            <div class="label">Service path</div>
+                            <h3>Planning for a group or event?</h3>
+                            <p>
+                                The services page now has a stronger structure too, so visitors can quickly
+                                understand delivery, catering, and team meal support.
+                            </p>
+                            <a class="journey-link" href="Services.html">See service options</a>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section class="cta-panel animate-rise delay-5">
+                <div>
+                    <h2>From plated flavor to specialty products, everything starts here.</h2>
+                    <p>
+                        Use the menu for fast ordering, the services page for larger plans, and the contact page
+                        when you want direct help from the Coupon Brand team.
+                    </p>
+                </div>
+                <a class="btn btn-primary" href="Contact.html">Contact Us</a>
+            </section>
+        </main>
+
+        <footer class="footer-shell animate-rise delay-5">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-title">Coupon Brand</div>
+                    <p>
+                        Fresh meals, premium presentation, and distinctive bee-product highlights brought together
+                        in one polished brand experience.
+                    </p>
+                </div>
+
+                <div class="footer-links">
+                    <div class="footer-title">Quick Links</div>
+                    <a href="index.html">Home</a>
+                    <a href="Menu.html">Menu</a>
+                     <a href="Community.html">Community</a>
+                    <a href="Services.html">Services</a>
+                    <a href="Contact.html">Contact</a>
+                    <a href="Blog.html">Blog</a>
+                </div>
+
+                <div class="footer-contact">
+                    <div class="footer-title">Contact</div>
+                    <a href="tel:+254708395295">+254 708 395 295 <br> +254 713 102 597</a>
+                    <a href="mailto:info@coupon.com">info@coupon.com</a>
+                    <span>Nairobi, Kenya</span>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                &copy; 2026 Powered by Coupon Brand | All Rights Reserved.
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

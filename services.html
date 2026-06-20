@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | Coupon Brand</title>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5979536587895968"
+     crossorigin="anonymous"></script>
+    <style>
+        :root {
+            --bg: #f7f1e8;
+            --surface: #fffaf3;
+            --surface-strong: #ffffff;
+            --text: #1f1b16;
+            --muted: #6e6254;
+            --accent: #d96b1f;
+            --accent-dark: #9d4710;
+            --line: rgba(31, 27, 22, 0.12);
+            --shadow: 0 24px 50px rgba(92, 56, 24, 0.16);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            color: var(--text);
+            background:
+                radial-gradient(circle at top left, rgba(255, 198, 133, 0.4), transparent 34%),
+                linear-gradient(180deg, #fff8ef 0%, #f4ecdf 100%);
+            min-height: 100vh;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .page-shell {
+            width: min(1120px, calc(100% - 32px));
+            margin: 24px auto 40px;
+        }
+
+        .topbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px;
+            padding: 18px 22px;
+            background: rgba(255, 250, 243, 0.8);
+            border: 1px solid rgba(255, 255, 255, 0.75);
+            border-radius: 24px;
+            backdrop-filter: blur(14px);
+            box-shadow: 0 16px 32px rgba(84, 54, 22, 0.08);
+        }
+
+        .brand {
+            font-size: 1.15rem;
+            font-weight: 800;
+            letter-spacing: 0.22em;
+        }
+
+        .brand span {
+            color: var(--accent);
+        }
+
+        .nav-links {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: flex-end;
+            gap: 10px;
+        }
+
+        .nav-links a {
+            padding: 10px 16px;
+            border-radius: 999px;
+            background: rgba(217, 107, 31, 0.08);
+            color: var(--accent-dark);
+            font-size: 0.95rem;
+            font-weight: 700;
+            transition: transform 0.2s ease, background 0.2s ease;
+        }
+
+        .nav-links a:hover,
+        .nav-links a:focus-visible {
+            background: rgba(217, 107, 31, 0.16);
+            transform: translateY(-2px);
+        }
+
+        .hero {
+            display: grid;
+            grid-template-columns: 1.15fr 0.85fr;
+            gap: 28px;
+            margin-top: 28px;
+            align-items: stretch;
+        }
+
+        .hero-copy,
+        .hero-visual,
+        .services-grid article,
+        .bee-service,
+        .info-card,
+        .process-card,
+        .cta-panel {
+            background: var(--surface-strong);
+            border: 1px solid rgba(255, 255, 255, 0.8);
+            border-radius: 30px;
+            box-shadow: var(--shadow);
+        }
+
+        .hero-copy {
+            padding: 44px;
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 16px;
+            border-radius: 999px;
+            background: rgba(217, 107, 31, 0.1);
+            color: var(--accent-dark);
+            font-size: 0.85rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+        }
+
+        .hero h1 {
+            margin-top: 22px;
+            font-size: clamp(2.4rem, 4vw, 4.6rem);
+            line-height: 0.98;
+        }
+
+        .hero h1 span {
+            color: var(--accent);
+        }
+
+        .hero p {
+            margin-top: 20px;
+            max-width: 580px;
+            color: var(--muted);
+            font-size: 1.05rem;
+            line-height: 1.7;
+        }
+
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px;
+            margin-top: 30px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 50px;
+            padding: 0 22px;
+            border-radius: 999px;
+            font-weight: 700;
+            transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--accent), #f3923d);
+            color: #fff;
+            box-shadow: 0 14px 30px rgba(217, 107, 31, 0.28);
+        }
+
+        .btn-secondary {
+            background: #f4e5d4;
+            color: var(--accent-dark);
+        }
+
+        .btn:hover,
+        .btn:focus-visible {
+            transform: translateY(-2px);
+        }
+
+        .hero-visual {
+            padding: 22px;
+            display: flex;
+            align-items: stretch;
+        }
+
+        .hero-image {
+            position: relative;
+            width: 100%;
+            min-height: 420px;
+            border-radius: 24px;
+            overflow: hidden;
+            background:
+                linear-gradient(180deg, rgba(19, 13, 9, 0.2), rgba(19, 13, 9, 0.72)),
+                url("images/Burger3.png") center/cover;
+        }
+
+        .hero-badge {
+            position: absolute;
+            left: 20px;
+            right: 20px;
+            bottom: 20px;
+            padding: 18px 20px;
+            border-radius: 22px;
+            background: rgba(255, 250, 243, 0.9);
+            color: var(--text);
+        }
+
+        .hero-badge strong {
+            display: block;
+            margin-bottom: 6px;
+            font-size: 1.05rem;
+        }
+
+        .section-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: end;
+            gap: 18px;
+            margin: 56px 0 22px;
+        }
+
+        .section-head h2 {
+            font-size: clamp(1.8rem, 3vw, 2.8rem);
+        }
+
+        .section-head p {
+            max-width: 460px;
+            color: var(--muted);
+            line-height: 1.6;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 22px;
+        }
+
+        .services-grid article {
+            padding: 28px;
+        }
+
+        .bee-service {
+            display: grid;
+            grid-template-columns: 0.88fr 1.12fr;
+            gap: 24px;
+            align-items: center;
+            grid-column: 1 / -1;
+            padding: 24px;
+        }
+
+        .bee-logo-wrap {
+            min-height: 100%;
+            padding: 20px;
+            border-radius: 26px;
+            background:
+                radial-gradient(circle at top left, rgba(255, 216, 140, 0.56), transparent 42%),
+                linear-gradient(180deg, #fffaf1 0%, #f3e3bc 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .bee-logo-wrap img {
+            width: min(100%, 320px);
+            filter: drop-shadow(0 18px 24px rgba(70, 48, 19, 0.16));
+        }
+
+        .bee-copy h3 {
+            margin-top: 18px;
+            font-size: 1.6rem;
+        }
+
+        .bee-copy p {
+            margin-top: 14px;
+            color: var(--muted);
+            line-height: 1.7;
+        }
+
+        .bee-actions {
+            margin-top: 20px;
+        }
+
+        .service-number {
+            display: inline-flex;
+            width: 46px;
+            height: 46px;
+            align-items: center;
+            justify-content: center;
+            border-radius: 14px;
+            background: rgba(217, 107, 31, 0.12);
+            color: var(--accent-dark);
+            font-weight: 800;
+        }
+
+        .services-grid h3 {
+            margin-top: 18px;
+            font-size: 1.35rem;
+        }
+
+        .services-grid p {
+            margin-top: 12px;
+            color: var(--muted);
+            line-height: 1.7;
+        }
+
+        .service-tag {
+            display: inline-block;
+            margin-top: 18px;
+            padding: 9px 14px;
+            border-radius: 999px;
+            background: #f8eee2;
+            color: var(--accent-dark);
+            font-size: 0.9rem;
+            font-weight: 700;
+        }
+
+        .info-grid,
+        .process-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 22px;
+            margin-top: 22px;
+        }
+
+        .info-card,
+        .process-card {
+            padding: 28px;
+        }
+
+        .info-card strong {
+            display: block;
+            font-size: 2.1rem;
+            color: var(--accent);
+        }
+
+        .info-card span,
+        .process-card p {
+            color: var(--muted);
+            line-height: 1.6;
+        }
+
+        .process-card strong {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 44px;
+            height: 44px;
+            border-radius: 50%;
+            margin-bottom: 18px;
+            background: #1f1b16;
+            color: #fff;
+        }
+
+        .process-card h3 {
+            margin-bottom: 12px;
+            font-size: 1.2rem;
+        }
+
+        .cta-panel {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 22px;
+            margin-top: 56px;
+            padding: 32px;
+            background:
+                linear-gradient(135deg, rgba(255, 181, 110, 0.26), rgba(255, 255, 255, 0.94)),
+                var(--surface-strong);
+        }
+
+        .cta-panel h2 {
+            font-size: clamp(1.8rem, 3vw, 2.6rem);
+            margin-bottom: 10px;
+        }
+
+        .cta-panel p {
+            color: var(--muted);
+            line-height: 1.6;
+            max-width: 560px;
+        }
+
+        .cta-panel .btn-primary {
+            white-space: nowrap;
+        }
+
+        @media (max-width: 960px) {
+            .hero,
+            .services-grid,
+            .info-grid,
+            .process-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .bee-service {
+                grid-template-columns: 1fr;
+            }
+
+            .cta-panel,
+            .section-head,
+            .topbar {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .nav-links {
+                justify-content: flex-start;
+            }
+        }
+
+        @media (max-width: 640px) {
+            .page-shell {
+                width: min(100% - 20px, 1120px);
+                margin: 12px auto 26px;
+            }
+
+            .hero-copy,
+            .info-card,
+            .process-card,
+            .services-grid article,
+            .cta-panel {
+                padding: 22px;
+            }
+
+            .hero-image {
+                min-height: 320px;
+            }
+
+            .hero h1 {
+                font-size: 2.35rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page-shell">
+        <header class="topbar">
+            <div class="brand">COUPON <span>BRAND</span></div>
+            <nav class="nav-links" aria-label="Primary">
+                <a href="index.html">Home</a>
+                <a href="Menu.html">Menu</a>
+                 <a href="Community.html">Community</a>
+                <a href="Services.html"aria-current="page">Services</a>
+                <a href="Contact.html">Contact</a>
+                <a href="Blog.html">Blog</a>
+                <a href="Login.html">Login</a>
+                <a href="Sign-up.html">Sign Up</a>
+            </nav>
+        </header>
+
+        <main>
+            <section class="hero">
+                <div class="hero-copy">
+                    <div class="eyebrow">Fresh food, delivered with care</div>
+                    <h1>Services built for <span>busy days</span> and hungry teams.</h1>
+                    <p>
+                        Coupon Brand serves more than meals. We help families, offices, and event hosts
+                        enjoy reliable food service with fast delivery, event-ready catering, and menu
+                        options designed for both comfort and convenience, alongside specialty apiculture offerings.
+                    </p>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" href="Menu.html">Explore the Menu</a>
+                        <a class="btn btn-secondary" href="Home.html">Back to Home</a>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="hero-image">
+                        <div class="hero-badge">
+                            <strong>Quick support for every order</strong>
+                            Same-day prep, event portions, and dependable customer care for each service package.
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <div class="section-head">
+                    <div>
+                        <h2>What we offer</h2>
+                    </div>
+                    <p>
+                        Each service is shaped around speed, freshness, and a warm experience from the
+                        first click to the final bite, with room for natural bee-product experiences too.
+                    </p>
+                </div>
+
+                <div class="services-grid">
+                    <article>
+                        <div class="service-number">01</div>
+                        <h3>Dine-in hospitality</h3>
+                        <p>
+                            Enjoy a relaxed meal experience with freshly prepared dishes, friendly service,
+                            and space that feels welcoming for solo guests, families, and small groups.
+                        </p>
+                        <div class="service-tag">Comfortable in-store experience</div>
+                    </article>
+
+                    <article>
+                        <div class="service-number">02</div>
+                        <h3>Fast local delivery</h3>
+                        <p>
+                            Order straight from our menu and get dependable delivery for lunch breaks, late
+                            dinners, or weekend cravings without sacrificing quality.
+                        </p>
+                        <div class="service-tag">Fresh meals on the move</div>
+                    </article>
+
+                    <article>
+                        <div class="service-number">03</div>
+                        <h3>Event catering</h3>
+                        <p>
+                            From birthdays to office meetings, we prepare crowd-friendly meals, portion
+                            planning, and setup support that keeps your event flowing smoothly.
+                        </p>
+                        <div class="service-tag">Ideal for gatherings and celebrations</div>
+                    </article>
+
+                    <article>
+                        <div class="service-number">04</div>
+                        <h3>Corporate meal support</h3>
+                        <p>
+                            Keep teams energized with scheduled meal drops, executive lunch trays, and
+                            practical packages for trainings, workshops, and full-day sessions.
+                        </p>
+                        <div class="service-tag">Reliable for teams and offices</div>
+                    </article>
+
+                    <article class="bee-service">
+                        <div class="bee-logo-wrap">
+                            <img src="images/Beeproducts.png" alt="Coupon Brand bee products logo">
+                        </div>
+
+                        <div class="bee-copy">
+                            <div class="service-number">05</div>
+                            <h3>Apiculture</h3>
+                            <p>
+                                Coupon Brand also supports apiculture through bee-product offerings, honey-centered
+                                wellness value, and natural specialty items that add a unique service layer beyond food.
+                            </p>
+                            <div class="service-tag">Bee products and natural specialties</div>
+                            <div class="hero-actions bee-actions">
+                                <a class="btn btn-primary" href="Explore.html">Explore more</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section>
+                <div class="section-head">
+                    <div>
+                        <h2>Why people choose us</h2>
+                    </div>
+                    <p>
+                        We combine a simple ordering experience with food that feels generous, polished,
+                        and ready for repeat visits.
+                    </p>
+                </div>
+
+                <div class="info-grid">
+                    <div class="info-card">
+                        <strong>Fresh</strong>
+                        <span>Prepared close to service time so meals arrive flavorful and satisfying.</span>
+                    </div>
+
+                    <div class="info-card">
+                        <strong>Flexible</strong>
+                        <span>Built for individual orders, shared trays, and custom group arrangements.</span>
+                    </div>
+
+                    <div class="info-card">
+                        <strong>Trusted</strong>
+                        <span>Friendly support and consistent service make re-ordering feel effortless.</span>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <div class="section-head">
+                    <div>
+                        <h2>How it works</h2>
+                    </div>
+                    <p>
+                        A simple three-step flow keeps things clear whether you are ordering lunch or
+                        planning a larger event.
+                    </p>
+                </div>
+
+                <div class="process-grid">
+                    <div class="process-card">
+                        <strong>1</strong>
+                        <h3>Choose your service</h3>
+                        <p>Select the menu items or support package that matches your appetite, team, or event size.</p>
+                    </div>
+
+                    <div class="process-card">
+                        <strong>2</strong>
+                        <h3>Confirm the details</h3>
+                        <p>Share timing, quantity, and any special notes so we can prepare everything accurately. Kindly, we offer tailored quotations for the first time interactions with Coupon Aliens.</p>
+                    </div>
+
+                    <div class="process-card">
+                        <strong>3</strong>
+                        <h3>Enjoy the experience</h3>
+                        <p>We prepare, package, and serve with care so your food arrives ready to impress.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="cta-panel">
+                <div>
+                    <h2>Ready to place an order or plan an event?</h2>
+                    <p>
+                        Start with the menu, then reach out for larger bookings or tailored service support.
+                        We are ready to help you serve something memorable.
+                    </p>
+                </div>
+                <a class="btn btn-primary" href="Menu.html">Order from Menu</a>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
